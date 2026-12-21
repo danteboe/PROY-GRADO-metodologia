@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/nb_helpers.py
+!/src/
+!/src/*.py
+!/notebooks/
+!/notebooks/*.ipynb
+!/tests/
+!/tests/test_*.py
