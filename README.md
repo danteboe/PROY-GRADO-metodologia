@@ -4,9 +4,9 @@ Juan David Torres Albarracín · Universidad de los Andes · 2026
 
 Este repositorio documenta cómo se identifican las experiencias de internacionalización en los historiales de cursos y cómo se comparan las trayectorias académicas de quienes participan y quienes no. **Los datos institucionales no se distribuyen.** Los cuadernos se entregan sin salidas, imágenes incrustadas ni metadatos de ejecución.
 
-## Recorrido por los cuadernos
+## Anexos metodológicos
 
-| Cuaderno | Pregunta que responde |
+| Anexo | Pregunta que responde |
 |---|---|
 | [01 · Inventario](notebooks/01_inventario_fuentes.ipynb) | ¿Qué representa cada fila y qué claves permiten relacionar las fuentes? |
 | [02 · Calidad](notebooks/02_calidad_datos.ipynb) | ¿Cómo se corrigen caracteres y se revisan faltantes y duplicados? |
@@ -17,6 +17,10 @@ Este repositorio documenta cómo se identifican las experiencias de internaciona
 | [07 · Evolución](notebooks/07_historico_evolucion.ipynb) | ¿Cómo se diferencian la composición anual y la tasa de inicio? |
 
 Al final de cada cuaderno se conserva una selección fija de resultados agregados del estudio. Los resultados incluyen totales, porcentajes, comparaciones y gráficos de barras reconstruidos a partir de las cifras mostradas. No se regeneran al ejecutar las celdas. La presentación de resultados aporta el avance previo a la primera experiencia del cuaderno 05. Las consultas anuales del Explorador complementan la serie del 07 entre 2024 y 2026. Un estudiante puede tener varios cursos. En el historial de movilidad se identificaron 8.067 personas distintas. De ellas, 8.036 pertenecen a la población analítica y cuentan como participantes en las tasas históricas. La participación acumulada y la tasa anual de primera experiencia tienen denominadores distintos.
+
+## Anexo B · Presentación de resultados
+
+[Consultar la presentación (versión pública)](Anexo_B_presentacion_publica.pdf). Esta selección conserva la numeración de las diapositivas originales y los resultados agregados pertinentes. Se excluyeron datos y desgloses que pudieran facilitar la identificación de grupos con pocos integrantes. La presentación completa y el tablero requieren acceso autorizado.
 
 ## Prueba sin acceso a las fuentes
 
